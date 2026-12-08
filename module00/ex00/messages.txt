@@ -1,0 +1,182 @@
+!!!!!!!!!!!MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: Of course! What would you like the email to your boss to be about?
+
+For example, is it:
+
+- Requesting a day off?
+- Explaining a situation?
+- Asking for a meeting?
+- Giving an update about your work?
+- Apologizing for something?
+- Resigning from your job?
+
+Tell me the purpose, and I'll write a professional, polite email for you.
+
+- Improved prompt: so i work in as a project manager in lumio company that includes 40 employees and makes amps and
+light fittings and it will move to planet Magrathea, and i have decided to follow and move in 5 weeks so i wanna ask  Marek, my manager, how Lumio's move to Magrathea will work exact date and
+time, what everyone has to prepare, what is covered? in a 5 lines email
+
+
+- Result: Dear Marek,
+
+As I have decided to relocate with Lumio in five weeks, I would like to know the exact date and time of the move.
+Could you please clarify what employees need to prepare before moving?
+I would also appreciate details about what moving expenses and arrangements will be covered by the company.
+Thank you for your help and clarification.
+
+Best regards,
+Project Manager
+
+- What made the difference: at first it did not know what is the email was about so it didnt
+write any thing , the Improved prompt give a better answer because i give it more 
+
+
+!!!!!!!!!!!!!!MESSAGE 2
+- Tool used:ChatGPT
+- Original prompt:dinner idea 
+- Result: Here’s an easy and delicious dinner idea! 🍽️
+
+[30-Minute Garlic Parmesan Chicken Penne in Cream Sauce Recipe | Instacart](https://images.openai.com/static-rsc-4/J-t-df8BQ38s-MlIfEkml0mJcIfJUDkuZtHi8p9LckKnPBgBZ69-iGT7sAVCoUYyuFFQdgYOZqDdaN1eCpWo8Erz21RkXVtdhwpPaAl9zV-144FMWf3DqqVp0lH47Sb_phQ7QBCsQqy22h2oEb5BSKhw42Sq1EOZxk7Y91Fzxlc?purpose=inline)
+
+[instacart.com](https://www.instacart.com/store/wegmans/recipes/4133838-30-minute-garlic-parmesan-chicken-penne-in-cream-sauce-2?utm_source=chatgpt.com)
+
+**Creamy Garlic Chicken Pasta**
+
+**Ingredients:**
+
+- Chicken breast
+- Pasta
+- Garlic and butter
+- Cooking cream
+- Parmesan cheese
+- Salt, pepper, and Italian herbs
+
+**How to make it:**
+
+1. Cook the pasta.
+2. Season and fry the chicken until golden.
+3. Add garlic, butter, and cooking cream.
+4. Mix in Parmesan and cooked pasta.
+5. Serve warm!
+
+Would you prefer something **healthy, budget-friendly, traditional Arabic, or quick (under 20 minutes)**? 😊
+
+-Improved prompt:i want you to give me an idea for dinner a meal for your household of 4, including 2 children,
+ quick to make between two moving boxes with the recipe
+-Result: I recommend making **one-pot creamy chicken and vegetable pasta**! It's quick, delicious, child-friendly, and perfect for a family of four while you're busy packing moving boxes. You only need one pot, so there's very little washing up!
+
+[Creamy Chicken Pot Pie Pasta with Vegetables (One Pot Dinner) - My Home Made Recipe](https://images.openai.com/static-rsc-4/e7ls8pDs4CNLBCDF5ltqJnywyQu8kHCe4nclg0Hvc-7VNQpJQJeIf96RBp1eFGOsJIn3Fx2RrVma1Qk6WOUVT-apRnajnWmkGviN62yPkEEvTahv4fjk2WCIlnAYbquWNEh1vmUN3ueJiwlF0StqXCFzYWscjduo9v8vOhf5TUA?purpose=inline)
+
+[Pâtes Crémeuses façon Tourte au Poulet en Une Casserole - TopAssiette.com](https://images.openai.com/static-rsc-4/QzzapFebKP7bA14wd2_UOeMuVhV0N1UKlO1p461ELFwU6gtEKe_1XVrxUf8K3ayRRuWG1pfBAfluqFlBCgz8CE6hl3ES8bHPPmwTyu-PvNiBDKzsbvOyz7teKMl8GySGKm7tuBLkY40266PIw5ZKy2vSz2vfprhasM3JBnVDy9Y?purpose=inline)
+
+[Receta de guiso de fideos con pollo, rápida y fácil - Infobae](https://images.openai.com/static-rsc-4/1DH_U6tbd2rcNxaE38bW6tnjqw6eo9MCwqWX63wwCp9JHnLO3PI6YXfECLrWBQJuBOLv5S6TzO7uh6ZaatVkK1pF4IkjLz7amOrWmi-y4GkVdVeZ7EOgE4E19jpVavB5oIYl9vGJ4d5nQsCToOMAjKyOwE7NqoF5k53T1FR1wW8?purpose=inline)
+
+9
+
+# **🍝 One-pot creamy chicken pasta**
+
+Easy
+
+25 minutes
+
+Serves 4
+
+## **Ingredients**
+
+- 300 g pasta (penne or fusilli)
+- 300 g chicken breast, cut into small cubes
+- 1 small carrot, grated
+- ½ cup sweet corn
+- 2 garlic cloves, minced
+- 2 tablespoons cooking oil
+- 3 cups chicken stock or water
+- ½ cup cooking cream or milk
+- ½ cup grated cheese
+- Salt and a little black pepper
+
+## **Recipe**
+
+**1. Cook the chicken (5 minutes)**
+
+Heat oil in a large pot. Add chicken cubes, garlic, and a little salt. Cook until the chicken is browned and cooked through.
+
+
+**2. Add the pasta (10–12 minutes)**
+
+Add pasta, grated carrot, sweet corn, and chicken stock. Stir and cook until the pasta is tender.
+
+
+**3. Make it creamy (3 minutes)**
+
+Add cooking cream or milk and grated cheese. Stir until everything is creamy and well combined.
+
+
+**4. Serve!**
+
+Let it cool slightly and divide into four bowls. Enjoy your dinner!
+
+## **Why this meal is perfect for moving day**
+
+- Only one pot to wash.
+- Ready in approximately 25 minutes.
+- Ingredients are easy to find in most supermarkets.
+- Vegetables are mixed into the pasta, making them more appealing to children.
+- Filling and nutritious for the whole family.
+
+**Moving-day tip:** Keep your cooking pot, wooden spoon, four plates, and cutlery in one clearly labelled kitchen essentials box instead of packing them away.
+
+Enjoy your dinner! ❤️
+- What made the difference: better answer recipe included 
+
+!!!!!!!!MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt:explain pensions
+- Result:## **What is a pension?**
+
+A **pension** is money that a person receives regularly after they stop working, usually when they reach retirement age.
+
+### **How does a pension work?**
+
+1. **While working:** You have a job and earn a salary.
+2. **Saving money:** Some money is taken from your salary and saved for your retirement. Your employer may also contribute.
+3. **Retirement:** When you reach retirement age, you stop working.
+4. **Receiving money:** You receive regular payments to help cover your living expenses.
+
+### **Example**
+
+Imagine you work at Lumio:
+
+- Your monthly salary is 1,000 JOD.
+- Every month, some money goes into a pension fund.
+- Your employer may also contribute money.
+- When you retire, you receive regular pension payments.
+
+### **Why are pensions important?**
+
+- They provide financial security after retirement.
+- They help pay for food, housing and other expenses.
+- They allow people to support themselves when they stop working.
+- They reduce financial dependence on family members.
+
+### **Important vocabulary**
+
+| Word         | Meaning                               |
+| ------------ | ------------------------------------- |
+| Pension      | Money received after retirement       |
+| Retirement   | Stopping work, usually because of age |
+| Pension fund | Money saved for retirement            |
+| Employer     | The company or person you work for    |
+| Employee     | A person who works for a company      |
+| Contribution | Money paid into a pension fund        |
+| Salary       | Money earned from working             |
+| Savings      | Money kept for future use             |
+
+**In simple words:** A pension is money you receive when you retire so you can continue paying for your daily needs without having to work.
+- Improved prompt:i wanna explain to my 9 years old about pensions who is asking you why their grandmother
+doesn't work any more in a 3 lines clear answer
+- Result:Grandma doesn't work anymore because she has reached an age called **retirement age**.\
+She receives money every month called a **pension**, which helps her pay for the things she needs.\
+This is money she earned through her years of working, so now she can enjoy her time and rest! 😊
+- What made the difference: a clear short appropriate answer for a child

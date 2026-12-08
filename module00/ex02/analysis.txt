@@ -1,0 +1,34 @@
+1. NOTICE PERIOD IN THE LEASE
+
+- The lease requires a notice period of THREE (3) MONTHS.
+- Reference: Article 6.1 of the lease.
+- The tenant must notify the landlord by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand delivery against a signed receipt.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: YES, if the move is an official professional transfer (mutation).
+- Reason(s): The tenant is moving because the company is relocating to another planet, Magrathea. This may qualify as a professional transfer.
+- Article(s) of the Housing Code: Article 15 of the French Law of 6 July 1989.
+- The notice period can be reduced from THREE MONTHS to ONE MONTH in the case of a professional transfer.
+- The tenant must mention this reason in the notice letter and provide supporting evidence, such as an official transfer document.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: Today (7 December 2026).
+- Estimated receipt by the landlord: 7 December 2026 (assuming same-day receipt).
+- Earliest possible departure: 7 January 2027 (with the reduced one-month notice period).
+- Compatible with the move in 5 weeks: YES.
+- Explanation: Five weeks from today is 11 January 2027. Therefore, the tenant can leave before the company move, provided the landlord receives the letter on 7 December and the professional transfer is accepted as a valid reason for reduced notice.
+- Without a valid reason for reduced notice, the three-month notice period would end on 7 March 2027, which would not be compatible with the move.
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | The tenant must pay rent exclusively by direct debit. | Article 4(c) of the Law of 6 July 1989 prohibits imposing direct debit as the exclusive payment method. |
+| Article 4.2 | A late payment automatically results in a penalty of 10% of the rent per week. | Article 4(i) of the Law of 6 July 1989 prohibits fines and penalties for breaches of the rental agreement. |
+| Article 7.3 | The tenant must insure the home exclusively with VOGON INSURANCE. | Article 4(b) of the Law of 6 July 1989 prohibits forcing tenants to use an insurance company chosen by the landlord. |
+| Article 7.5 | Keeping any pet whatsoever in the home is strictly forbidden. | Article 10 of the Law of 9 July 1970 prohibits a general ban on ordinary domestic pets in a main residence, except for certain legally permitted restrictions. |
